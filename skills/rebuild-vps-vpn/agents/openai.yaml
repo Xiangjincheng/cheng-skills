@@ -1,0 +1,4 @@
+interface:
+  display_name: "自建 VPS VPN 迁移与重建"
+  short_description: "在自有云主机重建 HY2、WireGuard 和 SSH 回退，验证分流及流量保护"
+  default_prompt: "使用 $rebuild-vps-vpn 根据我的环境核对现状，规划或重建个人 VPN，验证节点、国内和内网分流以及月度流量保护。"

@@ -1,0 +1,7 @@
+[Unit]
+Description=Public interface egress and VPN quota guard
+After=network-online.target nftables.service ufw.service
+Wants=network-online.target
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /etc/pvn/meter.py

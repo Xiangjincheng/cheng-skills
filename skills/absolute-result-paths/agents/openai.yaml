@@ -1,0 +1,7 @@
+interface:
+  display_name: "本地结果绝对路径"
+  short_description: "交付本地成果或追问文件位置时，核实并提供可复制的完整绝对路径"
+  default_prompt: "请用 $absolute-result-paths 核实本地成果的位置，直接给出能复制的绝对路径。"
+
+policy:
+  allow_implicit_invocation: true

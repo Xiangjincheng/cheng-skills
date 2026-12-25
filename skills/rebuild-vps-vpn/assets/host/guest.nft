@@ -1,0 +1,10 @@
+table inet pvn_guest
+delete table inet pvn_guest
+table inet pvn_guest {
+ chain restrict {
+  type filter hook output priority -45; policy accept;
+  meta skuid "pvn-guest" meta nfproto ipv6 drop
+  meta skuid "pvn-guest" fib daddr type local drop
+  meta skuid "pvn-guest" ip daddr { 0.0.0.0/8, 10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12, 192.168.0.0/16, 198.18.0.0/15, 224.0.0.0/4, 240.0.0.0/4 } drop
+ }
+}

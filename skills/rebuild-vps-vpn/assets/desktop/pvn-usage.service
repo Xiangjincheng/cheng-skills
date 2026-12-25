@@ -1,0 +1,10 @@
+[Unit]
+Description=Personal VPN usage card
+[Service]
+ExecStart=/usr/bin/python3 %h/.local/share/pvn-usage/reader.py
+Restart=on-failure
+RestartSec=30
+UMask=0077
+NoNewPrivileges=true
+[Install]
+WantedBy=default.target

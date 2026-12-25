@@ -1,0 +1,20 @@
+# Local data and development tools
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.ovpn
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.DS_Store
+# Local reports and automation output
+/*.csv
+/.playwright-cli/
+/browser-data/
+/pvn-rebuild.*/
+/bundle/

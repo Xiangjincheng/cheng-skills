@@ -1,0 +1,6 @@
+interface:
+  display_name: "Markdown 配图上传"
+  short_description: "按用户授权将 Markdown 正文配图上传至 Gitee 并替换引用"
+  default_prompt: "使用 $markdown-image-upload 上传当前 Markdown 的全部配图并替换图片链接。"
+policy:
+  allow_implicit_invocation: true

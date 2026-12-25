@@ -1,0 +1,6 @@
+interface:
+  display_name: "实验中心"
+  short_description: "将跨项目的实验、评测和仿真结果登记到本机统一浏览与对比中心"
+  default_prompt: "使用 $experiment-hub 整理这次实验，登记本机统一实验中心并验证结果链接。"
+policy:
+  allow_implicit_invocation: true

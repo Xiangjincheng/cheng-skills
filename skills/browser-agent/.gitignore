@@ -1,0 +1,12 @@
+node_modules/
+.playwright/
+.playwright-cli/
+profiles/
+profile/
+storage-state*.json
+state.json
+.env*
+*.log
+*.png
+*.webm
+*.zip

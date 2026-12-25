@@ -1,0 +1,4 @@
+interface:
+  display_name: "Browser Agent 浏览器助手"
+  short_description: "独立后台浏览、可视化登录、授权接管 Chrome，分步验证操作结果"
+  default_prompt: "使用 $browser-agent 在独立浏览器完成我指定的网页操作，核验结果并保护登录状态。"
